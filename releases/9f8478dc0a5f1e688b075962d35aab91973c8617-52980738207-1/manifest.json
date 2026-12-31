@@ -1,0 +1,31 @@
+{
+  "version": 4,
+  "assets": "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1",
+  "app": "factory-mcp-demo",
+  "global": "__sveltekit_ptrogr",
+  "start": "_app/immutable/entry/start.BVYmWoX0.js",
+  "appEntry": "_app/immutable/entry/app.0lCfSRDB.js",
+  "styles": [
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/assets/CredentialBackup.Cbt22YpI.css",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/assets/0.DDjvwRj3.css"
+  ],
+  "scripts": [],
+  "preloads": [
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/entry/start.BVYmWoX0.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/BYNVLS_B.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/CatxOAx-.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/-UyI9lYi.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/entry/app.0lCfSRDB.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/GIjfsZHf.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/T9HBYYsV.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/nodes/0.BKKbNp4G.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/BOh8cXVm.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/BA4TOe8T.js",
+    "https://yissok.github.io/factory-mcp-demo-dist/releases/9f8478dc0a5f1e688b075962d35aab91973c8617-52980738207-1/_app/immutable/chunks/BzNmKGaZ.js"
+  ],
+  "social": {
+    "title": "Factory Mcp Demo",
+    "description": "An interactive website created with Project Factory."
+  },
+  "viewport": "width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover"
+}
